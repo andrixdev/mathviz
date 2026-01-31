@@ -8,6 +8,7 @@ Python scripts to generate 2D and 3D textures for Unity out of various math obje
 
 - Install latest Python version.  
 - Install *numpy* package running `pip install numpy`
+- Install *OpenEXR* package running `pip install OpenEXR`
 - Run `py cloud_origins.py` or `python cloud_origins.py` depending on your main Python CLI call.  
 - The *output*  directory contains your exported texture files.  
 - Adapt the script by commenting or uncommenting revelant code sections.  
